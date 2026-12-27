@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AddToCartButton } from "@/components/AddToCartButton";
+import { BackButton } from "@/components/BackButton";
 import { Gallery } from "@/components/Gallery";
 import { ProductCard } from "@/components/ProductCard";
 import { SOCIAL, formatPrice, getCategory, getProduct, products } from "@/data/products";
@@ -59,13 +60,7 @@ export default async function ProductPage({ params }: Props) {
       </nav>
 
       <div className="mb-6">
-        <Link
-          href="/products"
-          className="inline-flex items-center gap-2 rounded-full border-2 border-slate-200 px-4 py-2 text-sm font-black text-slate-700 hover:bg-yellow-100 transition"
-          aria-label="الرجوع إلى المنتجات"
-        >
-          ← رجوع للمنتجات
-        </Link>
+        <BackButton label="← رجوع" />
       </div>
 
       <div className="grid gap-10 lg:grid-cols-2">
