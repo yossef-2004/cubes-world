@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
+import { BackButton } from "@/components/BackButton";
 import {
   categories,
   countInCategory,
@@ -89,6 +90,12 @@ export function ShopClient() {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-10">
+      {cat !== 'all' && (
+        <div className="mb-6">
+          <BackButton label="← رجوع لجميع المنتجات" />
+        </div>
+      )}
+
       <div className="mb-8 overflow-hidden rounded-[2rem] bg-gradient-to-l from-blue-600 to-blue-500 p-6 text-white md:p-8">
         <h1 className="text-3xl font-black md:text-4xl">جميع المنتجات</h1>
         <p className="mt-2 text-blue-50">
