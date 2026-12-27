@@ -59,13 +59,13 @@ export default async function ProductPage({ params }: Props) {
       </nav>
 
       <div className="mb-6">
-        <button
-          onClick={() => window.history.back()}
+        <Link
+          href="/products"
           className="inline-flex items-center gap-2 rounded-full border-2 border-slate-200 px-4 py-2 text-sm font-black text-slate-700 hover:bg-yellow-100 transition"
-          aria-label="الرجوع للصفحة السابقة"
+          aria-label="الرجوع إلى المنتجات"
         >
-          ← رجوع
-        </button>
+          ← رجوع للمنتجات
+        </Link>
       </div>
 
       <div className="grid gap-10 lg:grid-cols-2">
